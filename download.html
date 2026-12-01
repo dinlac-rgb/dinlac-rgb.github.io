@@ -67,6 +67,13 @@
   .act-guide b { color: #ffffff; }
   .act-guide kbd { display: inline-block; background: #13294a; border: 1px solid #2b4f7e; border-radius: 4px; padding: 0 6px; font: inherit; font-size: 0.82rem; color: #ffffff; white-space: nowrap; }
   .act-guide .act-safe { margin: 10px 0 0; color: #a9bdd6; font-size: 0.82rem; }
+  .act-sum { font-family: Consolas, "Courier New", monospace; font-size: 0.78rem; color: #8ea6c4; margin: -8px 0 14px; word-break: break-all; }
+  .act-sum b { color: #cfdcec; font-family: inherit; font-weight: 600; }
+  .act-sum a { color: #d8b25a; }
+  .act-warn { background: #08172f; border: 1px solid #2b4f7e; border-left: 3px solid #d8b25a; border-radius: 8px; padding: 12px 14px; margin: 14px 0 0; font-size: 0.88rem; color: #d5e1f0; }
+  .act-warn h4 { margin: 0 0 6px; color: #d8b25a; font-size: 0.9rem; }
+  .act-warn p { margin: 6px 0 0; line-height: 1.5; }
+  .act-warn code { font-family: Consolas, "Courier New", monospace; font-size: 0.82rem; color: #ffffff; background: #13294a; border-radius: 4px; padding: 1px 5px; word-break: break-all; }
   [hidden] { display: none !important; }
 </style>
 </head>
@@ -186,15 +193,16 @@
             <a class="btn btn-gold" id="t-download" href="https://github.com/dinlac-rgb/dinlac-rgb.github.io/releases/download/v1.0.0/BizPulse_Setup_v1.0.0.zip">Download for Windows</a>
           </div>
           <p class="act-file" id="t-file">BizPulse_Setup_v1.0.0.zip</p>
+          <p class="act-sum" id="t-sum" hidden><b>SHA-256</b> <span class="sum-hash"></span></p>
           <details class="act-guide" id="t-guide" open>
             <summary>How to install: 3 easy steps</summary>
             <div class="act-guide-body">
               <ol>
-                <li><b>Download the ZIP</b> with the button above. It arrives in your <b>Downloads</b> folder.</li>
-                <li><b>Extract the ZIP:</b> right-click it → <kbd>Extract All…</kbd> → <kbd>Extract</kbd>. A folder opens with the installer inside.</li>
-                <li><b>Run Setup.exe</b> from that folder. If a blue <b>"Windows protected your PC"</b> box appears, click <kbd>More info</kbd> → <kbd>Run anyway</kbd>. The BizPulse setup starts.</li>
+                <li><b>Download the ZIP</b> with the button above. It arrives in your <b>Downloads</b> folder. If your browser says the file <i>isn't commonly downloaded</i>: in Microsoft Edge click <kbd>…</kbd> → <kbd>Keep</kbd> (then <kbd>Show more</kbd> → <kbd>Keep anyway</kbd> if asked); in Chrome click <kbd>Keep</kbd>.</li>
+                <li><b>Extract the ZIP:</b> right-click it → <kbd>Extract All…</kbd> → <kbd>Extract</kbd>. A folder opens with the setup file inside: <b class="guide-exe">BizPulse_Setup_v1.0.0.exe</b>.</li>
+                <li><b>Double-click the setup file.</b> If a blue <b>"Windows protected your PC"</b> box appears, click <kbd>More info</kbd>, check that the app name is <b class="guide-exe">BizPulse_Setup_v1.0.0.exe</b>, then click <kbd>Run anyway</kbd>. Click <kbd>Yes</kbd> when Windows asks to allow changes. The BizPulse setup starts.</li>
               </ol>
-              <p class="act-safe">If Microsoft Edge still asks about the download, click <kbd>…</kbd> next to it → <kbd>Keep</kbd>. Windows double-checks every new program until many people have installed it; the ZIP comes straight from our official GitHub release, so it is safe.</p>
+              <p class="act-safe">Why the warning? Windows shows it for every new program that is not yet widely installed or that does not yet carry a code-signing certificate, which is the case for this first release of BizPulse. It is not a virus alert. Your office PC may be set by its administrator to block programs like this; if so, ask your IT person to allow it.</p>
             </div>
           </details>
 
@@ -217,25 +225,32 @@
           <p class="act-dl-for" id="side-edition" aria-live="polite">BizPulse Pro</p>
           <p class="act-sub">Version 1.0.0 · Windows 10 / 11, 64-bit · follows the edition you choose</p>
           <p class="act-file" id="side-file">BizPulse_Setup_v1.0.0.zip</p>
+          <p class="act-sum" id="side-sum" hidden><b>SHA-256</b> <span class="sum-hash"></span></p>
           <a class="btn btn-primary" id="side-download" href="https://github.com/dinlac-rgb/dinlac-rgb.github.io/releases/download/v1.0.0/BizPulse_Setup_v1.0.0.zip">Download BizPulse_Setup_v1.0.0.zip</a>
           <details class="act-guide" id="side-guide">
             <summary>How to install: 3 easy steps</summary>
             <div class="act-guide-body">
               <ol>
-                <li><b>Download the ZIP</b> with the button above. It arrives in your <b>Downloads</b> folder.</li>
-                <li><b>Extract the ZIP:</b> right-click it → <kbd>Extract All…</kbd> → <kbd>Extract</kbd>. A folder opens with the installer inside.</li>
-                <li><b>Run Setup.exe</b> from that folder. If a blue <b>"Windows protected your PC"</b> box appears, click <kbd>More info</kbd> → <kbd>Run anyway</kbd>. The BizPulse setup starts.</li>
+                <li><b>Download the ZIP</b> with the button above. It arrives in your <b>Downloads</b> folder. If your browser says the file <i>isn't commonly downloaded</i>: in Microsoft Edge click <kbd>…</kbd> → <kbd>Keep</kbd> (then <kbd>Show more</kbd> → <kbd>Keep anyway</kbd> if asked); in Chrome click <kbd>Keep</kbd>.</li>
+                <li><b>Extract the ZIP:</b> right-click it → <kbd>Extract All…</kbd> → <kbd>Extract</kbd>. A folder opens with the setup file inside: <b class="guide-exe">BizPulse_Setup_v1.0.0.exe</b>.</li>
+                <li><b>Double-click the setup file.</b> If a blue <b>"Windows protected your PC"</b> box appears, click <kbd>More info</kbd>, check that the app name is <b class="guide-exe">BizPulse_Setup_v1.0.0.exe</b>, then click <kbd>Run anyway</kbd>. Click <kbd>Yes</kbd> when Windows asks to allow changes. The BizPulse setup starts.</li>
               </ol>
-              <p class="act-safe">If Microsoft Edge still asks about the download, click <kbd>…</kbd> next to it → <kbd>Keep</kbd>. Windows double-checks every new program until many people have installed it; the ZIP comes straight from our official GitHub release, so it is safe.</p>
+              <p class="act-safe">Why the warning? Windows shows it for every new program that is not yet widely installed or that does not yet carry a code-signing certificate, which is the case for this first release of BizPulse. It is not a virus alert. Your office PC may be set by its administrator to block programs like this; if so, ask your IT person to allow it.</p>
             </div>
           </details>
+          <div class="act-warn">
+            <h4>Check your download (optional)</h4>
+            <p>Every installer has a SHA-256 fingerprint, listed above and in <a id="sums-link" href="https://github.com/dinlac-rgb/dinlac-rgb.github.io/releases/download/v1.0.0/SHA256SUMS.txt" rel="noopener">SHA256SUMS.txt</a>. To compare, open <b>PowerShell</b> in your Downloads folder and run:</p>
+            <p><code id="verify-cmd">Get-FileHash .\BizPulse_Setup_v1.0.0.zip</code></p>
+            <p>The <b>Hash</b> it prints must match the fingerprint shown here (capital or small letters do not matter).</p>
+          </div>
         </div>
 
         <div class="act-side">
           <h3>Quick installation guide</h3>
           <ol class="act-list">
             <li>Register on this page — choose <b>Free Trial</b> or <b>Paid Subscription</b>. Your key is shown here and emailed to you.</li>
-            <li>Download <b id="guide-file">BizPulse_Setup_v1.0.0.zip</b> (your edition's installer). <b>Extract the ZIP and run Setup.exe</b>; if Windows shows "Windows protected your PC", click <b>More info → Run anyway</b>.</li>
+            <li>Download <b id="guide-file">BizPulse_Setup_v1.0.0.zip</b> (your edition's installer). <b>Extract the ZIP and double-click <span class="guide-exe">BizPulse_Setup_v1.0.0.exe</span></b>; if Windows shows "Windows protected your PC", click <b>More info → Run anyway</b>.</li>
             <li>Open BizPulse. On first launch, enter your <b>Registered Email</b> and <b>Licence Key</b>, then press <b>Activate</b>.</li>
             <li>Bought a plan after your trial? Enter the new key in <b>Settings → License &amp; Device</b>. Your companies and vouchers are kept.</li>
             <li>Create your company and start entering vouchers.</li>
@@ -263,12 +278,13 @@
 </footer>
 
 <script src="assets/site.js"></script>
+<script src="assets/checksums.js"></script>
 <script>
 const LICENSE_API_URL = 'https://script.google.com/macros/s/AKfycbw8mANY_NTID4OHM_UzwuBcWxweNWGLNNITnCMRmqxevHXhDu7ZQVg95omKXxmvb8Nt3g/exec';
 /** The GitHub Release with the five Windows installers (each zipped: extract the ZIP and run Setup.exe), by edition. */
 const RELEASE_BASE = 'https://github.com/dinlac-rgb/dinlac-rgb.github.io/releases/download/v1.0.0/';
 const INSTALLERS = {
-  VX: 'BizPulse_Voice_Express_Setup_v1.0.0.zip',
+  VX: 'BizPulse_VoiceSwiftBill_Setup_v1.0.0.zip',
   BILL: 'BizPulse_Billing_Setup_v1.0.0.zip',
   LITE: 'BizPulse_Lite_Setup_v1.0.0.zip',
   STD: 'BizPulse_Standard_Setup_v1.0.0.zip',
@@ -281,7 +297,7 @@ const DEFAULT_DOWNLOAD_URL = RELEASE_BASE + INSTALLERS.PRO;
 
   // Free trial choices: the desktop trial code each key is made for (BP-<CODE>-…) and its length in days.
   const TRIAL_PLANS = {
-    TVX: { code: 'TVX', days: 7, name: 'BizPulse Voice Express — 7-Day Free Trial' },
+    TVX: { code: 'TVX', days: 7, name: 'BizPulse VoiceSwiftBill — 7-Day Free Trial' },
     TBILL: { code: 'TBILL', days: 7, name: 'BizPulse Billing — 7-Day Free Trial' },
     TLITE: { code: 'TLITE', days: 7, name: 'BizPulse Lite — 7-Day Free Trial' },
     TSTD: { code: 'TSTD', days: 15, name: 'BizPulse Standard — 15-Day Free Trial' },
@@ -289,7 +305,7 @@ const DEFAULT_DOWNLOAD_URL = RELEASE_BASE + INSTALLERS.PRO;
   };
   // Paid plans: the desktop edition code of the permanent key, and the trial code of the temporary key issued while payment is pending.
   const PAID_PLANS = {
-    VX: { code: 'VX', trial: 'TVX', name: 'BizPulse Pocket (Voice Express)', label: 'BizPulse Pocket · Voice Express (Mobile — ₹199 first year)' },
+    VX: { code: 'VX', trial: 'TVX', name: 'BizPulse VoiceSwiftBill', label: 'BizPulse VoiceSwiftBill (Mobile — ₹199 first year)' },
     BILL: { code: 'BILL', trial: 'TBILL', name: 'BizPulse Billing', label: 'BizPulse Billing (Desktop — ₹499/yr)' },
     LITE: { code: 'LITE', trial: 'TLITE', name: 'BizPulse Lite', label: 'BizPulse Lite (Desktop — ₹1,499/yr)' },
     STD_SILVER: { code: 'STD', trial: 'TSTD', name: 'BizPulse Standard Silver', label: 'BizPulse Standard Silver (1 Seat — ₹2,999/yr)' },
@@ -299,16 +315,31 @@ const DEFAULT_DOWNLOAD_URL = RELEASE_BASE + INSTALLERS.PRO;
     PRO_GOLD: { code: 'PRO', trial: 'TPRO', name: 'BizPulse Pro Gold', label: 'BizPulse Pro Gold (Up to 7 Seats — ₹20,999/yr)' },
     PRO_PLATINUM: { code: 'PRO', trial: 'TPRO', name: 'BizPulse Pro Platinum (Lifetime)', label: 'BizPulse Pro Platinum (Lifetime · Up to 7 Seats — ₹41,999)' }
   };
-  const TRIAL_LABELS = { TVX: 'BizPulse Voice Express — 7 Days Free', TBILL: 'BizPulse Billing — 7 Days Free', TLITE: 'BizPulse Lite — 7 Days Free', TSTD: 'BizPulse Standard — 15 Days Free', TPRO: 'BizPulse Pro — 21 Days Free' };
+  const TRIAL_LABELS = { TVX: 'BizPulse VoiceSwiftBill — 7 Days Free', TBILL: 'BizPulse Billing — 7 Days Free', TLITE: 'BizPulse Lite — 7 Days Free', TSTD: 'BizPulse Standard — 15 Days Free', TPRO: 'BizPulse Pro — 21 Days Free' };
   /** Older links: ?edition=TRIAL opens the free Pro trial; ?edition=VX | BILL | LITE | STD | PRO open that paid plan. */
   const EDITION_DEFAULT_PLAN = { VX: 'VX', BILL: 'BILL', LITE: 'LITE', STD: 'STD_SILVER', PRO: 'PRO_SILVER' };
   const PAID_TO_TRIAL = { VX: 'TVX', BILL: 'TBILL', LITE: 'TLITE', STD: 'TSTD', PRO: 'TPRO' };
 
   /** Trial and paid codes of one edition share its installer (TRIAL and CA keys use Pro's). */
   const FAMILY = { TVX: 'VX', VX: 'VX', TBILL: 'BILL', BILL: 'BILL', TLITE: 'LITE', LITE: 'LITE', TSTD: 'STD', STD: 'STD', TPRO: 'PRO', PRO: 'PRO', TRIAL: 'PRO', CA: 'PRO' };
-  const FAMILY_NAME = { VX: 'BizPulse Voice Express', BILL: 'BizPulse Billing', LITE: 'BizPulse Lite', STD: 'BizPulse Standard', PRO: 'BizPulse Pro' };
+  const FAMILY_NAME = { VX: 'BizPulse VoiceSwiftBill', BILL: 'BizPulse Billing', LITE: 'BizPulse Lite', STD: 'BizPulse Standard', PRO: 'BizPulse Pro' };
   const familyOf = (code) => FAMILY[String(code || '').toUpperCase()] || 'PRO';
   const installerUrl = (code) => RELEASE_BASE + INSTALLERS[familyOf(code)];
+  /** The SHA-256 of a release file (assets/checksums.js, written by build-all-editions.bat), or '' before it is filled in. */
+  const CHECKSUMS = (window.BIZPULSE_CHECKSUMS && typeof window.BIZPULSE_CHECKSUMS === 'object') ? window.BIZPULSE_CHECKSUMS : {};
+  const checksumOf = (file) => (/^[0-9a-f]{64}$/i.test(String(CHECKSUMS[file] || '')) ? String(CHECKSUMS[file]).toLowerCase() : '');
+  /** Shows a file's fingerprint under its name, the exe inside the ZIP in the install steps, and the matching check command. */
+  function showFile(file, sumId) {
+    const sum = checksumOf(file);
+    const box = document.getElementById(sumId);
+    if (box) { box.hidden = !sum; box.querySelector('.sum-hash').textContent = sum; }
+    const exe = file.replace(/\.zip$/i, '.exe');
+    document.querySelectorAll('.guide-exe').forEach((el) => { el.textContent = exe; });
+    const cmd = document.getElementById('verify-cmd');
+    if (cmd) cmd.textContent = 'Get-FileHash .\\' + file;
+  }
+  const sumsLink = document.getElementById('sums-link');
+  if (sumsLink) sumsLink.href = RELEASE_BASE + 'SHA256SUMS.txt';
 
   const $ = (id) => document.getElementById(id);
   const form = $('act-form');
@@ -346,6 +377,7 @@ const DEFAULT_DOWNLOAD_URL = RELEASE_BASE + INSTALLERS.PRO;
     $('side-download').href = RELEASE_BASE + file;
     $('side-download').textContent = 'Download ' + file;
     $('guide-file').textContent = file;
+    showFile(file, 'side-sum');
   }
   select.addEventListener('change', showInstaller);
   form.querySelectorAll('input[name="mode"]').forEach((r) => r.addEventListener('change', () => {
@@ -475,6 +507,7 @@ const DEFAULT_DOWNLOAD_URL = RELEASE_BASE + INSTALLERS.PRO;
     $('t-file').textContent = file;
     // Keep the Direct download card on the same installer.
     $('side-download').href = downloadUrl; $('side-download').textContent = 'Download ' + file; $('side-file').textContent = file; $('guide-file').textContent = file;
+    showFile(file, 'side-sum'); showFile(file, 't-sum');
     $('t-ref').textContent = ref || '—';
 
     const shareText = 'I use BizPulse for GST billing and accounting. Register with my referral code ' + ref + ' at https://mybizpulse.in/download.html';
